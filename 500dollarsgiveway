@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🎉 Free $500 Giveaway</title>
+  <meta name="description" content="Enter our Free $500 Giveaway – fast, simple, and secure." />
+  <meta property="og:title" content="Free $500 Giveaway" />
+  <meta property="og:description" content="Tap the button to join the giveaway!" />
+  <meta name="theme-color" content="#6C5CE7" />
+  <style>
+    :root{
+      --bg:#0b0b12; --card:#111424; --text:#e9ecf1; --muted:#9aa3b2; --accent:#7c5cff; --accent2:#00e7f0; --ring:#a88bff;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Inter,Arial,sans-serif;
+      color:var(--text); background:radial-gradient(1200px 600px at 10% -10%, #1d1640 0%, transparent 60%),
+               radial-gradient(900px 500px at 100% 0%, #0e3a52 0%, transparent 55%),
+               linear-gradient(180deg,#0a0b14 0%, #090a12 100%);
+    }
+    .container{max-width:1040px;margin-inline:auto;padding:24px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.3px}
+    .logo-badge{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;box-shadow:0 8px 24px rgba(124,92,255,.4)}
+    .logo-badge span{font-weight:900;color:#0b0b12}
+    .pill{font-size:12px;color:var(--accent2);border:1px solid rgba(124,92,255,.35);border-radius:999px;padding:6px 10px;background:rgba(124,92,255,.08);backdrop-filter:blur(6px)}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding:32px 0}
+    @media (max-width:920px){.hero{grid-template-columns:1fr;}}
+    .card{
+      background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));
+      border:1px solid rgba(168,139,255,.18);
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 10px 40px rgba(0,0,0,.35);
+      border-radius:20px; padding:26px; position:relative; overflow:hidden;
+    }
+    .shine:before{content:""; position:absolute; inset:-40%; transform:rotate(25deg); background:linear-gradient(90deg, transparent 0%, rgba(255,255,255,.06) 50%, transparent 100%); animation:shine 7s linear infinite}
+    @keyframes shine{0%{transform:translateX(-60%) rotate(25deg)}100%{transform:translateX(60%) rotate(25deg)}}
+    h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:6px 0 14px}
+    .subtitle{font-size:clamp(16px,2.2vw,18px);color:var(--muted);max-width:48ch}
+    .stats{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}
+    .stat{background:rgba(124,92,255,.08);border:1px solid rgba(124,92,255,.2);padding:10px 14px;border-radius:12px;font-size:14px}
+    .cta-area{display:flex;align-items:center;gap:14px;margin-top:22px;flex-wrap:wrap}
+    .btn{
+      --h:56px; height:var(--h); padding:0 22px; border-radius:16px; font-weight:800; letter-spacing:.2px; font-size:16px;
+      border:0; cursor:pointer; color:#0b0b12; position:relative; isolation:isolate;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      box-shadow:0 14px 30px rgba(124,92,255,.35), inset 0 -2px 0 rgba(0,0,0,.25);
+      text-decoration:none; display:inline-flex; align-items:center; gap:10px
+    }
+    .btn:after{content:""; position:absolute; inset:0; border-radius:inherit; box-shadow:0 0 0 0 rgba(168,139,255,.55); opacity:.9; animation:pulse 2.2s ease-out infinite; pointer-events:none}
+    @keyframes pulse{to{box-shadow:0 0 0 22px rgba(168,139,255,0);opacity:0}}
+    .safe{font-size:13px;color:var(--muted)}
+    .right .ticket{display:grid;gap:14px}
+    .ticket-inner{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+    .amount{font-size:44px;font-weight:900;letter-spacing:.5px}
+    .label{color:var(--muted)}
+    .dots{position:absolute; inset:0; pointer-events:none; opacity:.35}
+    .dots:before,.dots:after{content:""; position:absolute; width:220px; height:220px; background:radial-gradient(circle at 30% 30%, var(--accent) 0%, transparent 55%)}
+    .dots:after{right:-60px; bottom:-60px; filter:blur(12px); opacity:.6}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+    @media (max-width:920px){.features{grid-template-columns:1fr 1fr}}
+    @media (max-width:620px){.features{grid-template-columns:1fr}}
+    .feature{background:var(--card);border:1px solid rgba(168,139,255,.16);border-radius:16px;padding:18px}
+    .feature h3{margin:0 0 8px;font-size:16px}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+    .countdown{display:flex;gap:10px;align-items:center}
+    .time{min-width:68px;text-align:center;background:#0d1222;border:1px solid rgba(168,139,255,.25);border-radius:12px;padding:10px}
+    .time b{font-size:20px}
+    footer{margin-top:40px;color:var(--muted);font-size:12px;display:grid;gap:8px}
+    a.link{color:#b5a4ff;text-underline-offset:3px}
+    .confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+    .confetti i{position:absolute;width:6px;height:10px;background:linear-gradient(180deg,#fff,rgba(255,255,255,.3));opacity:.8;border-radius:2px;animation:fall linear infinite}
+    @keyframes fall{to{transform:translateY(120vh) rotate(360deg)}}
+  </style>
+</head>
+<body>
+  <div class="confetti" aria-hidden="true"></div>
+  <div class="container">
+    <nav class="nav">
+      <div class="logo">
+        <div class="logo-badge" aria-hidden="true"><span>$</span></div>
+        <span>FlashPrize</span>
+        <span class="pill">Free $500 Giveaway</span>
+      </div>
+      <span class="pill">Secure • 1-Step Entry</span>
+    </nav>
+    <section class="hero">
+      <div class="left card shine">
+        <h1>Claim Your <span style="color:var(--accent2)">$500</span> Giveaway</h1>
+        <p class="subtitle">It’s fast and easy — tap the button to participate. No complicated forms. Limited-time entry.</p>
+        <div class="stats">
+          <div class="stat">🔥 3,000+ entries today</div>
+          <div class="stat">⏳ Ends soon</div>
+          <div class="stat">✅ Secure redirect</div>
+        </div>
+        <div class="cta-area">
+          <a class="btn" href="https://www.profitableratecpm.com/yy62hhns?key=0a4b53a28e55857e3635c88e6d740454" target="_blank" rel="noopener noreferrer" aria-label="Join the $500 giveaway">
+            👉 Join Giveaway
+          </a>
+          <div class="countdown">
+            <div class="time"><b id="d">00</b><div class="label">Days</div></div>
+            <div class="time"><b id="h">00</b><div class="label">Hours</div></div>
+            <div class="time"><b id="m">00</b><div class="label">Minutes</div></div>
+            <div class="time"><b id="s">00</b><div class="label">Seconds</div></div>
+          </div>
+        </div>
+        <p class="safe">By tapping the button, you’ll be taken to our secure partner page to complete your participation.</p>
+        <div class="dots" aria-hidden="true"></div>
+      </div>
+      <div class="right card">
+        <div class="ticket">
+          <div class="ticket-inner">
+            <div>
+              <div class="label">Prize Amount</div>
+              <div class="amount">$500</div>
+            </div>
+            <div style="text-align:right">
+              <div class="label">Status</div>
+              <div style="font-weight:800;color:var(--accent2)">OPEN</div>
+            </div>
+          </div>
+          <div style="height:1px;background:linear-gradient(90deg,transparent,rgba(168,139,255,.35),transparent);"></div>
+          <ul style="margin:0;padding-left:18px;color:var(--muted);font-size:14px;line-height:1.6">
+            <li>One-click entry via secure partner link</li>
+            <li>Limited time — once the timer hits 0, entries close</li>
+            <li>18+ only. Check local eligibility rules.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="features">
+      <div class="feature">
+        <h3>⚡ Fast Entry</h3>
+        <p>Just tap the button to get started — it’s that simple.</p>
+      </div>
+      <div class="feature">
+        <h3>🔒 Secure & Verified</h3>
+        <p>We redirect through a trusted partner with modern security.</p>
+      </div>
+      <div class="feature">
+        <h3>🎁 Real Rewards</h3>
+        <p>Prize value: <strong>$500</strong>. Terms and conditions apply.</p>
+      </div>
+    </section>
+    <footer>
+      <div>© <span id="year"></span> FlashPrize. All rights reserved.</div>
+      <div>By participating you agree to the <a class="link" href="#" onclick="alert('Add your Terms link here');return false;">Terms</a> & <a class="link" href="#" onclick="alert('Add your Privacy link here');return false;">Privacy</a>. Always verify promotions and avoid sharing sensitive data.</div>
+    </footer>
+  </div>
+  <script>
+    (function(){
+      const now = Date.now();
+      const stored = localStorage.getItem('fp_deadline');
+      const deadline = stored ? parseInt(stored,10) : (now + 48*60*60*1000);
+      if(!stored) localStorage.setItem('fp_deadline', String(deadline));
+      function pad(n){return String(n).padStart(2,'0')}
+      function tick(){
+        const t = Math.max(0, deadline - Date.now());
+        const d = Math.floor(t/86400000);
+        const h = Math.floor((t%86400000)/3600000);
+        const m = Math.floor((t%3600000)/60000);
+        const s = Math.floor((t%60000)/1000);
+        document.getElementById('d').textContent = pad(d);
+        document.getElementById('h').textContent = pad(h);
+        document.getElementById('m').textContent = pad(m);
+        document.getElementById('s').textContent = pad(s);
+        if(t===0) clearInterval(int);
+      }
+      const int = setInterval(tick, 1000); tick();
+    })();
+    (function(){
+      const root = document.querySelector('.confetti');
+      const COLORS = ['#7c5cff','#00e7f0','#ffb86b','#ff6bcb','#b5a4ff','#6ef3a5'];
+      const COUNT = 40;
+      for(let i=0;i<COUNT;i++){
+        const el = document.createElement('i');
+        el.style.left = Math.random()*100 + 'vw';
+        el.style.top = (-10 - Math.random()*40) + 'vh';
+        el.style.background = `linear-gradient(180deg, ${COLORS[i%COLORS.length]}, rgba(255,255,255,.35))`;
+        el.style.animationDuration = (6 + Math.random()*6) + 's';
+        el.style.animationDelay = (Math.random()*3) + 's';
+        el.style.transform = `rotate(${Math.random()*360}deg)`;
+        root.appendChild(el);
+      }
+    })();
+  </script>
+</body>
+</html>
